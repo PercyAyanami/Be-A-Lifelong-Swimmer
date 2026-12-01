@@ -12,6 +12,15 @@
 | [Walsh Sisters Shine in Virginia 100 Speed Workout](https://www.youtube.com/watch?v=30tZzBGOZHo) | SwimSwam 的 *Practice + Pancakes* 公开视频。核对了原上传的标题、频道与说明。 | 观察 100 速度课中的起速、出水与后程动作。剪辑外的组数、配速和休息时间以视频说明或教练口述为准。 |
 | [Virginia Cavaliers Work 100 Speed after Dryland](https://www.youtube.com/watch?v=NNhgcPaLpYs) | SwimSwam 另一次公开拍摄。上传说明交代了先做陆上训练，再下水游快段的顺序。 | 对比同是 100 速度主题的不同训练日。如果陆训影响快速游进，可把需要计时的速度组排在当天陆训之前。 |
 
+## 微信视频号
+
+在微信内按下列账号名搜索，切换到「视频号」结果。
+
+- `WILLIAMSWIM`
+- `游泳不停哥`
+
+可以按当前要练的技术挑公开视频，例如抓水、换气或转身。每次选一个动作细节，在池里用同样的距离和配速复测。
+
 ## Princeton · Raunak Khosla 个案
 
 采访的四块内容可以拆开参考。

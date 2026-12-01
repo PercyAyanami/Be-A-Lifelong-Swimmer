@@ -91,6 +91,7 @@ PDF 页按封面起算。Hall 的 364 页电子版及 Hekmati 的 90 页文件�
 - **Swimming World · How They Train**。Princeton 教练 Matt Crispino 访谈，包含 Khosla 的自由泳有氧、混合泳速度和 200 蝶配速实例。 [Raunak Khosla 采访](https://www.swimmingworldmagazine.com/news/how-they-train-inside-the-work-of-princeton-multi-event-star-raunak-khosla/)
 - **Princeton Athletics 力量与体能**。校方部门、教练和校队力量房信息。 [Performance: Strength & Conditioning](https://goprincetontigers.com/sports/2018/9/26/performance-strength-conditioning)
 - **SwimSwam · Practice + Pancakes**。公开视频，重点看 UVA 的 100 速度课。 [SwimSwam YouTube](https://www.youtube.com/@SwimSwamTV) · [Walsh 姐妹 100 Speed Workout](https://www.youtube.com/watch?v=30tZzBGOZHo)
+- **微信视频号**。在微信内搜索 `WILLIAMSWIM` 或 `游泳不停哥`，切换到「视频号」结果。 [中文视频资源](Resources/NCAA与Ivy训练资源.md#微信视频号)
 - **NCAA 与更多校方、媒体素材**。赛制、码制与米制区别，以及怎样读个案和训练录像。 [NCAA 与 Ivy 资源说明](Resources/NCAA与Ivy训练资源.md)
 
 ## 证据与训练边界
