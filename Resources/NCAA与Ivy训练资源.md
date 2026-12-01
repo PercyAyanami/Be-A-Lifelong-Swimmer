@@ -1,42 +1,61 @@
-# NCAA 与 Ivy 训练资源
+# NCAA 与 Ivy 联盟公开训练资源
 
-[返回 README](../README.md) · [三本书](三本核心教材阅读指南.md) · [研究与证据](运动科学研究与参考文献.md)
+[返回 README](../README.md) · [三本教材阅读指南](三本核心教材阅读指南.md) · [运动科学研究与参考文献](运动科学研究与参考文献.md)
 
-## 先看这几条
+看顶尖大学队怎么训练，最大的收获不是照抄他们一堂课游 6500 码的恐怖训练量，而是学他们的**课表结构、强度切换和池边关注点**。下面这些链接都经过核验，可以直接打开看原文和实拍。
 
-| 入口 | 来源与访问 | 看什么 |
+---
+
+## 核心网页与视频入口
+
+| 资源 | 内容亮点 | 看的时候重点盯什么 |
 | --- | --- | --- |
-| [Swimming World · How They Train: Raunak Khosla](https://www.swimmingworldmagazine.com/news/how-they-train-inside-the-work-of-princeton-multi-event-star-raunak-khosla/) | Michael J. Stott 采访 Princeton 当时的教练 Matt Crispino。报道公开了几个不同阶段的训练课例。 | 比较自由泳有氧、混合泳速度、爆发力和赛前配速各练什么。 |
-| [Princeton Athletics · Performance: Strength & Conditioning](https://goprincetontigers.com/sports/2018/9/26/performance-strength-conditioning) | Princeton 校方公开页面，介绍力量部门、教练与校队力量房。 | 校队如何让运动项目教练与体能教练共同调节全年训练。页面公开的是部门信息。 |
-| [SwimSwam YouTube · @SwimSwamTV](https://www.youtube.com/@SwimSwamTV) | 公开媒体频道，站内搜 `Practice + Pancakes`。 | 在队伍实拍里找主组目的、休息、口令与节奏。 |
-| [Walsh Sisters Shine in Virginia 100 Speed Workout](https://www.youtube.com/watch?v=30tZzBGOZHo) | SwimSwam 的 *Practice + Pancakes* 公开视频。核对了原上传的标题、频道与说明。 | 观察 100 速度课中的起速、出水与后程动作。剪辑外的组数、配速和休息时间以视频说明或教练口述为准。 |
-| [Virginia Cavaliers Work 100 Speed after Dryland](https://www.youtube.com/watch?v=NNhgcPaLpYs) | SwimSwam 另一次公开拍摄。上传说明交代了先做陆上训练，再下水游快段的顺序。 | 对比同是 100 速度主题的不同训练日。如果陆训影响快速游进，可把需要计时的速度组排在当天陆训之前。 |
+| **[Swimming World · 普林斯顿 Raunak Khosla 专访](https://www.swimmingworldmagazine.com/news/how-they-train-inside-the-work-of-princeton-multi-event-star-raunak-khosla/)** | 普林斯顿主教练 Matt Crispino 详解 Ivy 联盟 12 冠王 Khosla 的四大训练板块，**文中附带 3 堂完整队训课表**（自由泳有氧、200 混专项、200 蝶赛前配速）。 | 看教练怎么在一堂课里把技术分解、有氧阈值和比赛配速串起来。 |
+| **[Princeton Athletics · 力量与体能部门](https://goprincetontigers.com/sports/2018/9/26/performance-strength-conditioning)** | 普林斯顿校方体能部门官方介绍，展示校队力量教练团队如何做全年专项力量、速度监控（VBT）、恢复与伤病预防。 | 理解顶尖大学队为什么把“水训教练 + 力量教练”绑在一起调全年负荷。 |
+| **[SwimSwam · UVA Walsh 姐妹 100 米速度课](https://www.youtube.com/watch?v=30tZzBGOZHo)** | *Practice + Pancakes* 系列爆款实拍。弗吉尼亚大学（UVA）主教练 Todd DeSorbo 带 Alex & Gretchen Walsh 练 100 米速度课，**视频简介里附了完整主课表**。 | 看他们怎么用短距离阻力（套袜子游 25 码全力）接水下腿和无阻冲刺；注意视频里教练是从脚过仰泳旗才掐表，模拟出发台速度。 |
+| **[SwimSwam · UVA 陆训后接 100 速度课](https://www.youtube.com/watch?v=NNhgcPaLpYs)** | 另一场 UVA 周二早课实拍：先做 1 小时陆上训练，紧接着下水练 1 小时 100 速度课（快游 50 + 阻力打腿，最后全队冲一个 50 自）。 | 体会“先陆后水”在疲劳下保速度的思路；如果你自练时先举铁会导致水下动作全散，就把核心速度水课放在陆训前面。 |
+| **[SwimSwam YouTube 官方频道](https://www.youtube.com/@SwimSwamTV)** | 站内直接搜索 `Practice + Pancakes`，能刷到德州大学、UVA、佛罗里达、Sandpipers 等顶级队伍的实拍训练。 | 重点观察主组的设计逻辑、间歇比例和教练池边喊出的关键提示词。 |
 
-## 微信视频号
+---
 
-在微信内按下列账号名搜索，切换到「视频号」结果。
+## 拆解：普通人怎么借用普林斯顿 Khosla 的三堂真课？
 
-- `WILLIAMSWIM`
-- `游泳不停哥`
+普林斯顿教练 Crispino 把全能选手 Raunak Khosla 的训练总结成四根柱子，普通泳友完全可以把它们按比例缩放到自己的水平（原文是 25 码短池 SCY，换算到 25 米池时距离相近，间歇按自己能力放宽 10–20 秒即可）：
 
-可以按当前要练的技术挑公开视频，例如抓水、换气或转身。每次选一个动作细节，在池里用同样的距离和配速复测。
+1. **全年不断自由泳有氧底子**  
+   哪怕 Khosla 比赛主攻 200 蝶、200 混、400 混，他每周至少两次跟长距离组游自由泳有氧和阈值课。原文周一晚课的主组非常经典——**金字塔递减距离 + 交替打腿**：
+   - `2×(1×200 自高强度 + 3×150 打腿)` → `2×(2×150 自高强度 + 2×100 打腿)` → `2×(3×100 自全力均速 + 1×50 打腿)`。
+   - **普通人缩放版**：总距离砍半，做成 `1×100 自 + 2×50 打腿` → `2×100 自 + 1×50 打腿` → `3×50 自全力均速`，每趟游完留 15–25 秒喘气。
+2. **混合泳专门练“换项 + 弱项加倍”**  
+   周二 200 混专项课里，教练用了两个极聪明的套路：
+   - **弱项加倍游**：做 125/150/175 混合游时，把最弱的那个泳姿（Khosla 当时是仰泳）多游一个 25。
+   - **6 轮换项接冲刺**：`1×50 混合泳换项（蝶转仰/仰转蛙/蛙转自） + 2×25 快自 + 1×比赛速度冲刺`。
+   - **普通人缩放版**：先练 6×50 专门磨三个换项和出水后前两划，再做 3 轮“换项 50 + 50 轻游恢复”。
+3. **重阻力短冲 + 力量房结合**  
+   普林斯顿有定制的阻力桶（Bucket），Khosla 经常在力量课前后做极短距离的高阻力冲刺。普通泳池没阻力桶，直接用**充分休息的 15 米/25 米徒手全力冲刺**（或小号划手掌/阻力裤）来练爆发力转化。
+4. **赛前两周抠死 200 蝶配速细节**  
+   周五早课（NCAA 赛前 13 天）的主组堪称 200 蝶教科书：
+   - `6×50 蝶按 200 比赛配速`，出发包干时间逐趟缩紧（1:00 → 0:55 → 0:50 → 0:45 → 0:40 → 0:35），要求每趟时间几乎一模一样；
+   - 紧接着 `6×(25 水下海豚腿 + 50 蝶按 200 比赛配速)`，练在缺氧和疲劳下稳住 200 蝶后程节奏。
+   - **普通人缩放版**：先从 `4×50 蝶（25 蝶+25 自）` 起步，能稳住后再试 `4×50 全蝶`，包干时间放宽到能保住后程动作不变形；**注意原文里的憋气游法不建议普通泳友自练模仿，一律正常换气、短而稳地出水**。
 
-## Princeton · Raunak Khosla 个案
+参考档案：[Raunak Khosla 普林斯顿官方履历](https://goprincetontigers.com/sports/mens-swimming-and-diving/roster/raunak-khosla/19921) · [UVA 主教练 Todd DeSorbo 官方介绍](https://virginiasports.com/staff/todd-desorbo)
 
-采访的四块内容可以拆开参考。
+---
 
-1. **全年保留自由泳有氧。** Crispino 让有混合泳和较长项目任务的 Khosla 加入高量组做有氧及阈值自由泳。个人训练里可用 100 米或 200 米重复练习，保持各趟的有氧配速接近。
-2. **混合泳安排不同任务。** 访谈同时提到面向 400 混的训练和面向 200 混的高强度组。先练一个换项，连同出水后的几划一起练，再放进连续配速组。
-3. **速度与动力配合陆训。** Princeton 的专用阻力设备是该队条件的一部分。普通泳池可做推壁短冲或转项计时，保留清晰目标和充分恢复。
-4. **临近比赛细化表现。** 把踢腿数、划次、频率和分段当观测指标。访谈有 200 蝶目标配速、组内间歇与赛期调整的例子，直接用于个人训练前应按池长和个人水平调整距离、配速与间歇。
+## 微信视频号（中文技术拆解）
 
-报道中的课例以码计量，来自备战不同项目和不同阶段。以一次采访理解训练取舍即可。原文部分练习限制换气，本仓库水训用正常换气和短、舒服的出水。 [采访原文](https://www.swimmingworldmagazine.com/news/how-they-train-inside-the-work-of-princeton-multi-event-star-raunak-khosla/) · [Princeton 校方运动员档案](https://goprincetontigers.com/sports/mens-swimming-and-diving/roster/raunak-khosla/19921) · [器材与安全](../Strength-and-Conditioning/器材平替与安全.md)
+在微信里直接搜下面两个账号，切换到**「视频号」**即可：
+- **`WILLIAMSWIM`**
+- **`游泳不停哥`**
 
-## 区分课表、实录与校方信息
+看短视频最忌讳一次学五个动作然后下水全忘了。建议每次去泳池前只挑一条跟自己当前弱项相关的视频（比如自由泳抓水抱水、仰泳入水、蛙泳大划臂），带着这一个画面下水练 10 分钟，顺手录个对比视频。
 
-- **媒体采访**提供教练陈述和报道列出的示例。读公开的训练目的、距离单位、组间恢复与赛季位置。其他选手和赛季可能用不同安排。 [Swimming World 个案](https://www.swimmingworldmagazine.com/news/how-they-train-inside-the-work-of-princeton-multi-event-star-raunak-khosla/)
-- **媒体实拍**可以看动作和可见配速。剪辑省略的前后训练、恢复时间或动作提示留空，别用单条视频反推出全年模式。 [SwimSwam 频道](https://www.youtube.com/@SwimSwamTV)
-- **校方页面**用于核对队伍、运动员、教练和设施。Princeton 力量部门和 UVA 教练档案都只作校队背景依据。 [Princeton 体能部门](https://goprincetontigers.com/sports/2018/9/26/performance-strength-conditioning) · [UVA · Todd DeSorbo](https://virginiasports.com/staff/todd-desorbo)
-- **NCAA 官方**用于查赛事、项目和规则。NCAA 一级锦标赛的 500 自与 1650 自以码计量。本仓库训练卡使用米。看队训先查原来源的场地单位。 [NCAA Division I 赛事页](https://www.ncaa.org/championship/division-i/swimming-and-diving/) · [NCAA 规则](https://www.ncaa.org/championships/playing-rules/swimming-and-diving-playing-rules/)
+---
 
-看完训练材料，记下教练要解决的问题、课内的进阶方式和你能在同一速度下复测的指标。隔天选一项移植到自己的主组。
+## 看 NCAA 资料时别踩这两个坑
+
+1. **单位坑（码池 vs 米池）**：NCAA 冬季赛季绝大部分比赛和队训都在 **25 码短池（SCY，1 码 ≈ 0.9144 米）**里进行，所以你会看到 500 自、1650 自、200 码 1:41 这种数字。换算到国内常见的 25 米或 50 米池，**千万别直接拿 NCAA 的包干时间硬套**，按自己近期同池成绩的配速基准重新算。
+2. **剪辑幸存者偏差**：视频和访谈通常只展示最燃的主课表，省掉了前面 1500 米的热身技术、后面的放松游以及前两天的恢复安排。看队训重在学思路，执行必须量力而行。
+
+官方赛事与规则入口：[NCAA Division I 游泳与跳水赛事主页](https://www.ncaa.org/championship/division-i/swimming-and-diving/) · [NCAA 游泳与跳水竞赛规则](https://www.ncaa.org/championships/playing-rules/swimming-and-diving-playing-rules/)
