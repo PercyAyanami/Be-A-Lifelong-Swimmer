@@ -11,8 +11,6 @@
 | [SwimSwam YouTube · @SwimSwamTV](https://www.youtube.com/@SwimSwamTV) | 公开媒体频道，站内搜 `Practice + Pancakes`。 | 在队伍实拍里找主组目的、休息、口令与节奏。 |
 | [Walsh Sisters Shine in Virginia 100 Speed Workout](https://www.youtube.com/watch?v=30tZzBGOZHo) | SwimSwam 的 *Practice + Pancakes* 公开视频。核对了原上传的标题、频道与说明。 | 观察 100 速度课中的起速、出水与后程动作。剪辑外的组数、配速和休息时间以视频说明或教练口述为准。 |
 | [Virginia Cavaliers Work 100 Speed after Dryland](https://www.youtube.com/watch?v=NNhgcPaLpYs) | SwimSwam 另一次公开拍摄。上传说明交代了先做陆上训练，再下水游快段的顺序。 | 对比同是 100 速度主题的不同训练日。如果陆训影响快速游进，可把需要计时的速度组排在当天陆训之前。 |
-| [Todd DeSorbo’s Open Practice Series · MD-06331](https://www.championshipproductions.com/cgi-bin/champ/p/Swimming-Diving/Todd-DeSorbos-Open-Practice-Series_MD-06331.html) | Championship Productions 付费商业系列。厂商索引可核验商品名和内容摘要，本次直连返回 403。商品编号 MD-06331，正片通过付费商品页购买。 | 商品目录有 50 自的力量与速度课及 100 米速度耐力课。可按训练目的找对应模块。 |
-| [50 自力量与速度](https://www.youtube.com/watch?v=6pPuyDkjqhc) · [100 米速度耐力](https://www.youtube.com/watch?v=iftiFtAO6hE) | Championship Productions 官方 YouTube 频道公开预览。 | 商品页访问受限时，可先从两个预览核对模块主题。 |
 
 ## Princeton · Raunak Khosla 个案
 
@@ -31,6 +29,5 @@
 - **媒体实拍**可以看动作和可见配速。剪辑省略的前后训练、恢复时间或动作提示留空，别用单条视频反推出全年模式。 [SwimSwam 频道](https://www.youtube.com/@SwimSwamTV)
 - **校方页面**用于核对队伍、运动员、教练和设施。Princeton 力量部门和 UVA 教练档案都只作校队背景依据。 [Princeton 体能部门](https://goprincetontigers.com/sports/2018/9/26/performance-strength-conditioning) · [UVA · Todd DeSorbo](https://virginiasports.com/staff/todd-desorbo)
 - **NCAA 官方**用于查赛事、项目和规则。NCAA 一级锦标赛的 500 自与 1650 自以码计量。本仓库训练卡使用米。看队训先查原来源的场地单位。 [NCAA Division I 赛事页](https://www.ncaa.org/championship/division-i/swimming-and-diving/) · [NCAA 规则](https://www.ncaa.org/championships/playing-rules/swimming-and-diving-playing-rules/)
-- **商业教学**按厂商说明核对主题。训练卡剂量来自原创编排，付费商品没有被作为其中的可核对课表证据。 [厂商发布的 100 米速度耐力预览](https://www.youtube.com/watch?v=iftiFtAO6hE)
 
 看完训练材料，记下教练要解决的问题、课内的进阶方式和你能在同一速度下复测的指标。隔天选一项移植到自己的主组。

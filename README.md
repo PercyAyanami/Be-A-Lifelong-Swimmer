@@ -39,7 +39,7 @@ PDF 页按封面起算。Hall 的 364 页电子版及 Hekmati 的 90 页文件�
 
 ### Gary W. Hall Sr.、Devin Murphy · Fundamentals of Fast Swimming
 
-用来诊断推进、阻力、呼吸、出发、转身与出水。技术章适合与自己的侧面和正面录像一起看。 [The Race Club 合法来源](https://theraceclub.com/product/fundamentals-of-fast-swimming/)
+用来诊断推进、阻力、呼吸、出发、转身与出水。技术章适合与自己的侧面和正面录像一起看。 [仓库内 PDF](Resources/NEWFundamentals%20of%20Fast%20Swimming%20--%20Gary%20W_%20Hall%20M_D_%20OLY%20Devin%20Murphy%20--%202020%20--%20The%20Race%20Club%20Inc_%20--%209781735441412.pdf)
 
 | 分类 | 各章与 PDF 起页 |
 | --- | --- |
@@ -54,7 +54,7 @@ PDF 页按封面起算。Hall 的 364 页电子版及 Hekmati 的 90 页文件�
 
 ### Andrew Sheaff · A Constraints-Led Approach to Swim Coaching
 
-用来设计任务。先定义要保住的速度或动作，把重复距离、间歇、划次、节拍或反馈改一项，最后回到正常全泳复测。 [Routledge 合法来源](https://www.routledge.com/9780367724788)
+用来设计任务。先定义要保住的速度或动作，把重复距离、间歇、划次、节拍或反馈改一项，最后回到正常全泳复测。 [仓库内 PDF](Resources/A%20Constraints-Led%20Approach%20to%20Swim%20Coaching%20--%20ANDREW_%20SHEAFF%20--%20Routledge%20studies%20in%20constraints-led%20methodologies%20in%20sport%20--%20Routledge%20--%20isbn13%209780367724788%20-.pdf)
 
 | 分类 | 各章与 PDF／印刷起页 |
 | --- | --- |
@@ -66,7 +66,7 @@ PDF 页按封面起算。Hall 的 364 页电子版及 Hekmati 的 90 页文件�
 
 ### Deniz Hekmati · Foundations of Strength Training for Swimmers
 
-用来挑选陆训和测试，处理不同专项与恢复负荷。初学优先核心控制、基本蹲拉和低量跳投，能稳定重复后再进阶。 [Swimmer Strength 合法来源](https://swimmerstrength.com/swimmer-strength-book/)
+用来挑选陆训和测试，处理不同专项与恢复负荷。初学优先核心控制、基本蹲拉和低量跳投，能稳定重复后再进阶。 [仓库内 PDF](Resources/Foundations%20of%20Strength%20Training%20for%20Swimmers%20-%20A%20complete%20guide%20to%20develop%20swimming%20power%20and%20manage%20injuries%20%28Hekmati%20Deniz%29%20%28z-library.sk%2C%201lib.sk%2C%20z-lib.sk%29.pdf)
 
 | 分类 | 各章与 PDF 页段 |
 | --- | --- |
@@ -86,12 +86,11 @@ PDF 页按封面起算。Hall 的 364 页电子版及 Hekmati 的 90 页文件�
 | 周安排、专项力量、减量 | Hekmati 3–5、7、9–10 · [周安排示例](Strength-and-Conditioning/陆上力量与赛季周期.md)。 |
 | 没有专业器材或需要反馈 | Sheaff 4、6–7 · Hall 3–5 · [器材平替](Strength-and-Conditioning/器材平替与安全.md)。 |
 
-## 公开训练素材与付费资源
+## 公开训练素材
 
 - **Swimming World · How They Train**。Princeton 教练 Matt Crispino 访谈，包含 Khosla 的自由泳有氧、混合泳速度和 200 蝶配速实例。 [Raunak Khosla 采访](https://www.swimmingworldmagazine.com/news/how-they-train-inside-the-work-of-princeton-multi-event-star-raunak-khosla/)
 - **Princeton Athletics 力量与体能**。校方部门、教练和校队力量房信息。 [Performance: Strength & Conditioning](https://goprincetontigers.com/sports/2018/9/26/performance-strength-conditioning)
 - **SwimSwam · Practice + Pancakes**。公开视频，重点看 UVA 的 100 速度课。 [SwimSwam YouTube](https://www.youtube.com/@SwimSwamTV) · [Walsh 姐妹 100 Speed Workout](https://www.youtube.com/watch?v=30tZzBGOZHo)
-- **Todd DeSorbo’s Open Practice Series**。Championship Productions 的付费教学系列，可在商品目录找 50 自速度与动力、100 米速度耐力主题。 [厂商公开预览](https://www.youtube.com/watch?v=iftiFtAO6hE) · [付费商品页（部分网络访问受限）](https://www.championshipproductions.com/cgi-bin/champ/p/Swimming-Diving/Todd-DeSorbos-Open-Practice-Series_MD-06331.html)
 - **NCAA 与更多校方、媒体素材**。赛制、码制与米制区别，以及怎样读个案和训练录像。 [NCAA 与 Ivy 资源说明](Resources/NCAA与Ivy训练资源.md)
 
 ## 证据与训练边界
@@ -100,10 +99,10 @@ PDF 页按封面起算。Hall 的 364 页电子版及 Hekmati 的 90 页文件�
 | --- | --- |
 | A | 同行评审的原始研究。参考受试者、项目、研究设计及具体测量。 |
 | B | 专业著作。用于解释技战术、选动作、设计练习和复测。 |
-| C | 教练采访、实拍、商业目录。用于理解当时的训练目的与条件。 |
+| C | 公开教练采访与训练实拍。用于理解当时的训练目的与条件。 |
 | R | 官方规则、安全指引。训练和比赛遵守相应场地与赛事要求。 |
 | D | 原创课表与周安排。按个人水平试做，记录后调整。 |
 
-[研究文献、引用键与安全来源](Resources/运动科学研究与参考文献.md)提供 A1–A9 和规则入口。训练示例是基于资料的原创编排，非 NCAA 官方课表。[Resources 目录](Resources/)汇集三本书的章节导航、训练素材和研究出处。
+[研究文献、引用键与安全来源](Resources/运动科学研究与参考文献.md)提供 A1–A9 和规则入口。训练示例是基于资料的原创编排，非 NCAA 官方课表。[Resources 目录](Resources/)汇集三本书的 PDF、章节导航、公开训练素材和研究出处。
 
 在有救生员的场馆游泳。快速水下和台出要有教练监督、场地许可与泳道空间。避免过度换气、长时间屏气与水中负重。15 米是某些泳姿的规则界限，训练出水以舒适和动作质量为准。 [出发、呼吸与水下安全](Strength-and-Conditioning/器材平替与安全.md#水中安全与竞赛动作)
