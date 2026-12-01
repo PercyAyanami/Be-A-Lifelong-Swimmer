@@ -1,7 +1,7 @@
 # Be-A-Lifelong-Swimmer
-Some famous books, websites, videos about professional swimming training.
+A Chinese-language guide to competitive swimming, with event training examples, dryland exercises, and a reading guide.
 
-这是一份中文竞技泳池训练手册。先从一个分项找到最该测的技术瓶颈，再用书里的动作解释和任务设计挑一组水训。想补力量的读者可以先用两次全身课，再到泳池验证蹬壁、出水或后程抓水有没有改善。
+这是一份中文竞技泳池训练手册。先选一个比赛项目，找出最可能拖慢成绩的环节，再用书里的动作解释和任务设计挑一组水训。想补力量的读者可以先用两次全身课，再到泳池验证蹬壁、出水或后程抓水有没有改善。
 
 ## 从这里开始
 
@@ -10,7 +10,7 @@ Some famous books, websites, videos about professional swimming training.
 | 平时很少举铁 | [陆上力量与赛季周期](Strength-and-Conditioning/陆上力量与赛季周期.md) → Hekmati 第 1、4 章 → [肌肉群与动作库](Strength-and-Conditioning/游泳专项肌肉群与动作库.md) | 先测推壁 5 米和出水后的首划。每周做 1–2 次全身训练，复测时保持池长和起点一样。 |
 | 会游，但全力时动作散 | Hall 读对应泳姿章 → Sheaff 第 2、3、5、10 章 → 对应专项 | 在同一个 25 或 50 米内只改一项，如头位或入水方向。记录配速、划次和录像。 |
 | 转身与出水慢 | Hall 第 22–27 章 → Sheaff 第 17 章 → [器材平替与安全](Strength-and-Conditioning/器材平替与安全.md) | 在有教练和合适场地时录两次转身，比较墙前 5 米到墙后 10 米。普通自练用短推壁接水面。 |
-| 后程掉速 | 对应专项的后程主组 → Sheaff 第 5 章 → [配速与计时](Strength-and-Conditioning/陆上力量与赛季周期.md#池长配速与计时) | 用近期同池成绩为起点。短段练后程速度，长段看配速漂移和动作质量。 |
+| 后程掉速 | 对应专项的后程主组 → Sheaff 第 5 章 → [配速与计时](Strength-and-Conditioning/陆上力量与赛季周期.md#池长配速与计时) | 用近期同池成绩为起点。短段练后程速度，长段看分段是否逐渐变慢，以及动作能否维持。 |
 | 想看大学队怎样练 | [NCAA 与 Ivy 训练资源](Resources/NCAA与Ivy训练资源.md) → [研究与证据](Resources/运动科学研究与参考文献.md) | 先记这堂课的目的、观察指标和距离单位，再把其中一个训练任务缩放到自己的水平。 |
 
 ## 18 项泳池训练思路
@@ -25,7 +25,7 @@ Some famous books, websites, videos about professional swimming training.
 | 蝶泳 | [50 米](Butterfly/50米蝶泳训练思路.md) · [100 米](Butterfly/100米蝶泳训练思路.md) | [200 米](Butterfly/200米蝶泳训练思路.md) |
 | 个人混合泳 | [100 米（短池）](Individual-Medley/100米混合泳训练思路.md) | [200 米](Individual-Medley/200米混合泳训练思路.md) · [400 米](Individual-Medley/400米混合泳训练思路.md) |
 
-每项含供能、关键技术、肌群到中英文动作、初始剂量和平替、水中主组、陆上到水面和水下的转化、复测与周安排。米数和间歇为原创示例。多项目兼练共用力量课，从最重要的 1–2 组水中主课开始。
+每项含供能、关键技术、肌群到中英文动作、初始剂量和平替、水中主组、陆上到水面和水下的转化、复测与周安排。米数和间歇为原创示例。多项目兼练共用力量课，每周先安排 1–2 次最重要的专项水课。
 
 ### 通用训练
 
@@ -71,7 +71,7 @@ PDF 页按封面起算。Hall 的 364 页电子版及 Hekmati 的 90 页文件�
 | 分类 | 各章与 PDF 页段 |
 | --- | --- |
 | 控制与体线 | 1 核心（8–18） · 2 流线与水下踢腿（19–28） |
-| 能力建设与专项 | 3 爆发与增强式训练（29–34） · 4 年龄与专项区别（35–41） · 5 专项陆上动作（42–48） |
+| 能力建设与专项 | 3 爆发与增强式训练（29–34） · 4 年龄与专项区别（35–40） · 5 专项陆上动作（41–48） |
 | 个体差异与赛期 | 6 高活动度与偏僵硬（49–52） · 7 赛前减量（53–57） |
 | 持续训练 | 8 伤病与训练（58–65） · 9 恢复（66–70） · 10 测试（71–84） |
 
@@ -86,12 +86,12 @@ PDF 页按封面起算。Hall 的 364 页电子版及 Hekmati 的 90 页文件�
 | 周安排、专项力量、减量 | Hekmati 3–5、7、9–10 · [周安排示例](Strength-and-Conditioning/陆上力量与赛季周期.md)。 |
 | 没有专业器材或需要反馈 | Sheaff 4、6–7 · Hall 3–5 · [器材平替](Strength-and-Conditioning/器材平替与安全.md)。 |
 
-## 公开训练与合法入口
+## 公开训练素材与付费资源
 
 - **Swimming World · How They Train**。Princeton 教练 Matt Crispino 访谈，包含 Khosla 的自由泳有氧、混合泳速度和 200 蝶配速实例。 [Raunak Khosla 采访](https://www.swimmingworldmagazine.com/news/how-they-train-inside-the-work-of-princeton-multi-event-star-raunak-khosla/)
 - **Princeton Athletics 力量与体能**。校方部门、教练和校队力量房信息。 [Performance: Strength & Conditioning](https://goprincetontigers.com/sports/2018/9/26/performance-strength-conditioning)
 - **SwimSwam · Practice + Pancakes**。公开视频，重点看 UVA 的 100 速度课。 [SwimSwam YouTube](https://www.youtube.com/@SwimSwamTV) · [Walsh 姐妹 100 Speed Workout](https://www.youtube.com/watch?v=30tZzBGOZHo)
-- **Todd DeSorbo’s Open Practice Series**。Championship Productions 的付费教学系列，可在商品目录找 50 自速度与动力、100 米速度耐力主题。 [厂商商品页](https://www.championshipproductions.com/cgi-bin/champ/p/Swimming-Diving/Todd-DeSorbos-Open-Practice-Series_MD-06331.html)
+- **Todd DeSorbo’s Open Practice Series**。Championship Productions 的付费教学系列，可在商品目录找 50 自速度与动力、100 米速度耐力主题。 [厂商公开预览](https://www.youtube.com/watch?v=iftiFtAO6hE) · [付费商品页（部分网络访问受限）](https://www.championshipproductions.com/cgi-bin/champ/p/Swimming-Diving/Todd-DeSorbos-Open-Practice-Series_MD-06331.html)
 - **NCAA 与更多校方、媒体素材**。赛制、码制与米制区别，以及怎样读个案和训练录像。 [NCAA 与 Ivy 资源说明](Resources/NCAA与Ivy训练资源.md)
 
 ## 证据与训练边界
@@ -104,6 +104,6 @@ PDF 页按封面起算。Hall 的 364 页电子版及 Hekmati 的 90 页文件�
 | R | 官方规则、安全指引。训练和比赛遵守相应场地与赛事要求。 |
 | D | 原创课表与周安排。按个人水平试做，记录后调整。 |
 
-[研究文献、引用键与安全来源](Resources/运动科学研究与参考文献.md)提供 A1–A9 和规则入口。训练示例是基于资料的原创编排，非 NCAA 官方课表。仓库提供原创文字、书目和合法链接。
+[研究文献、引用键与安全来源](Resources/运动科学研究与参考文献.md)提供 A1–A9 和规则入口。训练示例是基于资料的原创编排，非 NCAA 官方课表。[Resources 目录](Resources/)汇集三本书的章节导航、训练素材和研究出处。
 
-在有救生员的场馆游泳。快速水下和台出要有教练监督、场地许可与泳道空间。避免过度换气、长时间屏气与水中负重。15 米是某些泳姿的规则界限，训练出水以舒适和动作质量为准。 [安全与器材全文](Strength-and-Conditioning/器材平替与安全.md)
+在有救生员的场馆游泳。快速水下和台出要有教练监督、场地许可与泳道空间。避免过度换气、长时间屏气与水中负重。15 米是某些泳姿的规则界限，训练出水以舒适和动作质量为准。 [出发、呼吸与水下安全](Strength-and-Conditioning/器材平替与安全.md#水中安全与竞赛动作)
