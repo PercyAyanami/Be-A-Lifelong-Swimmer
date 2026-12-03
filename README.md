@@ -46,6 +46,7 @@
 - **[陆上力量与赛季周期](Strength-and-Conditioning/陆上力量与赛季周期.md)**：从零开始的 A/B 两次全身课、10 周从基础到减量的安排、一周四水两陆排法，以及短池/长池配速和计时怎么记。
 - **[游泳专项肌肉群与动作库](Strength-and-Conditioning/游泳专项肌肉群与动作库.md)**：把游泳最关键的发力链条拆成下肢蹬伸、上肢抓水/肩胛稳定、核心抗旋/流线三大块，附中英文动作名、平替和 Hekmati 页码。
 - [运动前热身激活与运动后拉伸放松](Strength-and-Conditioning/运动前热身激活与运动后拉伸放松.md)提供训练前后各 10–15 分钟的流程、泳姿专项动作、恢复日与比赛日安排，以及泡沫轴用法。
+- **[Kate Douglass · EliteForm 陆上力量课](Strength-and-Conditioning/Kate-Douglass-EliteForm/README.md)** · 11 个动作的健身房实练版与 14 个动作的截图记录。
 - **[器材平替与安全](Strength-and-Conditioning/器材平替与安全.md)**：没有阻力塔、力台、水下摄像机、出发台时在普通泳池和家里怎么平替，顺带理清竞赛触壁/水下规则和防浅水昏迷红线。
 
 ---
